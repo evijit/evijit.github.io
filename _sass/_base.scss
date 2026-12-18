@@ -647,6 +647,35 @@ footer.sticky-bottom {
         font-weight: bolder;
       }
 
+      .award-line {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 0.3rem 0 0.15rem;
+      }
+
+      .award-badge {
+        --badge-accent: #b45309;
+        gap: 0.35rem;
+        padding: 0.26rem 0.6rem;
+        font-size: 0.72rem;
+
+        i {
+          font-size: 0.68rem;
+        }
+
+        html[data-theme='dark'] & {
+          --badge-accent: #fbbf24;
+        }
+      }
+
+      .award-note {
+        font-size: 0.78rem;
+        font-style: italic;
+        color: var(--global-text-color-light);
+      }
+
       .author {
         a {
           border-bottom: 1px dashed var(--global-theme-color);

@@ -148,6 +148,12 @@
         <div class="periodical">
           {{ entry.note | strip }}
         </div>
+        {%- if entry.award %}
+        <div class="award-line">
+          <span class="site-badge award-badge"><i class="fas fa-trophy" aria-hidden="true"></i>{{ entry.award }}</span>
+          {%- if entry.award_note %}<span class="award-note">{{ entry.award_note }}</span>{%- endif %}
+        </div>
+        {%- endif %}
 
           <!-- Links/Buttons -->
           <div class="links">

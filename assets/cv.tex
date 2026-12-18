@@ -65,6 +65,12 @@
   {\normalsize\tikz[baseline]\node[anchor=base,draw=awesome!30,fill=awesome!7,text=awesome,rounded corners=5pt,inner xsep=0.55ex,inner ysep=0.4ex,text height=1.15ex,text depth=.2ex,font=\bfseries\fontsize{6.7pt}{8pt}\selectfont]{#1};}%
 }
 
+% Award marker for papers: gold pill with a trophy, placed after the title.
+\definecolor{awardgold}{HTML}{B45309}
+\newcommand{\awardpill}[1]{%
+  \hspace{0.35em}{\normalsize\tikz[baseline]\node[anchor=base,draw=awardgold!45,fill=awardgold!9,text=awardgold,rounded corners=5pt,inner xsep=0.55ex,inner ysep=0.4ex,text height=1.15ex,text depth=.2ex,font=\bfseries\fontsize{6.7pt}{8pt}\selectfont]{\faTrophy\hspace{0.3em}#1};}%
+}
+
 \geometry{left=1.75cm, top=1.5cm, right=1.75cm, bottom=1.2cm, footskip=.45cm}
 
 \newcolumntype{L}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}p{#1}}
@@ -402,7 +408,7 @@
   \resumeSubHeadingListStart
 
         \paper
-        {\href{https://arxiv.org/abs/2606.09809}{Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting}
+        {\href{https://arxiv.org/abs/2606.09809}{Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting}\awardpill{Spotlight}
         }
         {NeurIPS '26}
         {{\bf Avijit Ghosh}, A. Reuel, W. M. Kennedy, J. Chim, Y. Huang, S. Yadav, A. Kornilova, D. Stachura, K. Klyman, J. Mickel, F. Friedrich, M. Lamparth, J. Batzner, A. Mishra, J. Sania, E. Habba, N. Heath, S. Rismani, U. Gohar, A. Loehr, D. Manheim, R. Dhar, S. H. Nelaturu, A. Sinha, L. Choshen, Y. Hao, Y. Long, A. Tran, D. Sharma, I. Khire, A. Saha, S. Sahoo, M. Hardy, M. A. Riegler, K. Manghnani, M. Lin, Y. Jiang, A. Yehudai, N. Moniz, Y. Jernite, Z. Talat, S. Biderman, M. Akhtar, J. Ji, A. Hofmann, M. Kochenderfer, S. Koyejo, I. Solaiman}
@@ -465,7 +471,7 @@
         {Vancouver, CA}
 
         \paper
-        {\href{https://arxiv.org/abs/2503.16861}{In-House Evaluation Is Not Enough: Towards Robust Third-Party Flaw Disclosure for General-Purpose AI}
+        {\href{https://arxiv.org/abs/2503.16861}{In-House Evaluation Is Not Enough: Towards Robust Third-Party Flaw Disclosure for General-Purpose AI}\awardpill{Spotlight Poster}
         }
         {ICML '25}
         {S. Longpre, K. Klyman, R. Appel, S. Kapoor, R. Bommasani, M. Sahar, S. McGregor, {\bf Avijit Ghosh}, B. Blili-Hamelin, N. Butters, A. Nelson, A. Elazari, A. Sellars, C. Ellis, D. Sherrets, D. Song, H. Geiger, I. Cohen, L. McIlvenny, M. Srikumar, M. Jaycox, M. Anderljung, N. Johnson, N. Carlini, N. Miailhe, N. Marda, P. Henderson, R. Portnoff, R. Weiss, V. Westerhoff, Y. Jernite, R. Chowdhury, P. Liang, A. Narayanan.}
@@ -514,7 +520,7 @@
         {Montréal, CA}
 
         \paper
-        {\href{https://arxiv.org/pdf/2303.16972.pdf}{Queer In AI: A Case Study in Community-Led Participatory AI}
+        {\href{https://arxiv.org/pdf/2303.16972.pdf}{Queer In AI: A Case Study in Community-Led Participatory AI}\awardpill{Best Paper}
         }
         {FAccT '23}
         {Organizers of Queer In AI, A. Ovalle, A. Subramonian, A. Singh, C. Voelcker, D. Sutherland, D. Locatelli, E. Breznik, F. Klubička, H. Yuan, H. J, H. Zhang, J. Shriram, K. Lehman, L. Soldaini, M. Sap, M. Deisenroth, M. Pacheco, M. Ryskina, M. Mundt, M. Agarwal, N. McLean, P. Xu, A. Pranav, R. Korpan, R. Ray, S. Mathew, S. Arora, S. John, T. Anand, V. Agrawal, W. Agnew, Y. Long, Z. Wang, Z. Talat, {\bf Avijit Ghosh}, N. Dennler, M. Noseworthy, S. Jha, E. Baylor, A. Joshi, N. Bilenko, A. McNamara, R. Gontijo-Lopes, A. Markham, E. Dòng, J. Kay, M. Saraswat, N. Vytla, L. Stark.}
@@ -535,7 +541,7 @@
         {Oxford, UK}
 
       \paper
-        {\href{https://arxiv.org/pdf/1912.07579.pdf}{Algorithms that ``Don't See Color": Comparing Biases in Lookalike and Special Ad Audiences}
+        {\href{https://arxiv.org/pdf/1912.07579.pdf}{Algorithms that ``Don't See Color": Comparing Biases in Lookalike and Special Ad Audiences}\awardpill{Best Paper Runner-Up (ConPro)}
         }
         {AIES '22}
         {Piotr Sapiezynski, {\bf Avijit Ghosh}, Levi Kaplan, Alan Mislove, Aaron Rieke}
@@ -552,7 +558,7 @@
       {Christo Wilson, {\bf Avijit Ghosh}, Shan Jiang, Alan Mislove, Lewis Baker, Janelle Szary, Kelly Trindel, Frida Polli}{Toronto, CA (Virtual)}
 
     \paper
-      {\href{https://link.springer.com/chapter/10.1007/978-3-030-15719-7_23}{Public Sphere 2.0: Targeted Commenting in Online News Media}}{ECIR '19}
+      {\href{https://link.springer.com/chapter/10.1007/978-3-030-15719-7_23}{Public Sphere 2.0: Targeted Commenting in Online News Media}\awardpill{Best Poster}}{ECIR '19}
       {Ankan Mullick, Sayan Ghosh*, Ritam Dutt*, {\bf Avijit Ghosh*},   Abhijnan Chakrabarty}{Cologne, DE}
 
     \resumeSubHeadingListEnd
