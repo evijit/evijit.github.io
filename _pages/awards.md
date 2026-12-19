@@ -18,8 +18,8 @@ nav_order: 7
 
 ### 2022–2026
 
-- **Spotlight Paper** — NeurIPS 2026 ([Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting](https://arxiv.org/abs/2606.09809))
-- **Spotlight Poster** — ICML 2025
+- **Spotlight** — NeurIPS 2026 ([Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting](https://arxiv.org/abs/2606.09809))
+- **Spotlight** — ICML 2025 ([In-House Evaluation Is Not Enough: Towards Robust Third-Party Flaw Disclosure for General-Purpose AI](https://arxiv.org/abs/2503.16861))
 - **Best AI Art** — CVPR 2024
 - **Best Paper** — ACM FAccT 2023
 - **Best Paper, Runner-Up** — ConPro 2022 (IEEE S&P Workshop)
